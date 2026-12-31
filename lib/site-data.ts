@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   description:
     "Computer Science and Engineering student exploring software engineering, artificial intelligence, and computer vision. Portfolio of projects, skills, and achievements.",
   url: "https://ishack-portfolio.vercel.app",
-  github: "https://github.com/ISHACK",
+  github: "https://github.com/ISHACK-S",
   linkedin: "https://www.linkedin.com/in/ishack-s-45b423316/",
   email: "ishackgamer8@gmail.com",
   cvPath: "/ISHACK-S-CV.pdf",
@@ -18,28 +18,17 @@ export const SITE_CONFIG = {
 export const FEATURED_PROJECTS = [
   {
     number: "01",
-    name: "ScholarFlowAI",
-    category: "AI / EdTech / Learning Technology",
+    name: "CTF-Solver",
+    category: "Cybersecurity / Security Engineering / MCP",
     description:
-      "An AI-powered study guide and career-planning platform designed to transform academic material into structured learning experiences and personalized learning paths.",
-    tags: ["AI", "EdTech", "Next.js", "TypeScript"],
-    repoUrl: "https://github.com/ISHACK-S/ScholarFlow",
+      "A Windows-first, local CTF investigation platform with an MCP interface. It combines a typed capability registry, bounded archive intake, SHA-256 and signature-based artifact analysis, evidence provenance, loopback security controls, a supervised process registry, and specialist workflows across forensics, cryptography, reverse engineering, web, pwn, and misc investigation.",
+    tags: ["Python", "MCP", "Windows", "Artifact Analysis", "Security"],
+    repoUrl: "https://github.com/ISHACK-S/CTF-Solver",
     demoUrl: null,
-    accent: "#32D7FF",
+    accent: "#FF303F",
   },
   {
     number: "02",
-    name: "LogSmite / Autolog",
-    category: "Developer Tools / GitHub Automation",
-    description:
-      "A developer tooling project focused on automating changelog and release-note generation from repository changes and development workflows.",
-    tags: ["Automation", "GitHub", "Developer Tools", "Markdown"],
-    repoUrl: "https://github.com/ISHACK-S/Autolog",
-    demoUrl: null,
-    accent: "#C5FF4A",
-  },
-  {
-    number: "03",
     name: "Schel",
     category: "Productivity / Scheduling Application",
     description:
@@ -47,7 +36,29 @@ export const FEATURED_PROJECTS = [
     tags: ["Productivity", "Scheduling", "JavaScript"],
     repoUrl: "https://github.com/ISHACK-S/Schel-A-Schedule-Managing-Tool",
     demoUrl: null,
-    accent: "#9B6DFF",
+    accent: "#FF5260",
+  },
+  {
+    number: "03",
+    name: "LogSmite / Autolog",
+    category: "Developer Tools / GitHub Automation",
+    description:
+      "A developer tooling project focused on automating changelog and release-note generation from repository changes and development workflows.",
+    tags: ["Automation", "GitHub", "Developer Tools", "Markdown"],
+    repoUrl: "https://github.com/ISHACK-S/Autolog",
+    demoUrl: null,
+    accent: "#990018",
+  },
+  {
+    number: "04",
+    name: "ScholarFlowAI",
+    category: "AI / EdTech / Learning Technology",
+    description:
+      "An AI-powered study guide and career-planning platform designed to transform academic material into structured learning experiences and personalized learning paths.",
+    tags: ["AI", "EdTech", "Next.js", "TypeScript"],
+    repoUrl: "https://github.com/ISHACK-S/ScholarFlow",
+    demoUrl: null,
+    accent: "#FF303F",
   },
 ];
 
@@ -63,25 +74,25 @@ export const ARCHIVE_PROJECTS = [
     status: "concept",
   },
   {
-    name: "Valsia AI",
-    category: "AI / Education",
+    name: "StartupTN News Portal",
+    category: "WEB DEVELOPMENT / EDITORIAL CMS",
     description:
-      "An AI mentor and learning assistant concept focused on learning roadmaps and ongoing guidance.",
-    tags: ["AI", "Education", "Mentoring"],
-    repoUrl: "https://github.com/ISHACK-S/valsia-1",
+      "An editorial news platform and admin CMS for startup and innovation updates across Tamil Nadu. Built with React, Vite, Express, MySQL and Cloudinary, supporting publishing, editorial workflows and media management.",
+    tags: ["React", "Vite", "Node.js", "Express", "MySQL", "Cloudinary"],
+    repoUrl: "https://github.com/ISHACK-S/Startup-TN-News-Portal",
     demoUrl: null,
-    status: "concept",
+    status: "application",
   },
   {
-    name: "TriageX",
-    category: "Healthcare Technology",
+    name: "ARGUS-AEGIS",
+    category: "AI / ADVERSARIAL COMPUTER VISION / SECURITY",
     description:
-      "A healthcare management system project developed in a hackathon context.",
-    tags: ["Healthcare", "Hackathon", "Web App"],
-    repoUrl:
-      "https://github.com/ISHACK-S/Kanini-X-Pragyan-Hackathon-0",
+      "A collaborative adversarially aware computer-vision prototype that evaluates image trustworthiness through detector fusion, suspicious-region localization, defensive transformations, semantic verification and tamper-evident audit logging.",
+    tags: ["Python", "FastAPI", "React", "PyTorch", "Computer Vision", "Adversarial ML"],
+    repoUrl: "https://github.com/ISHACK-S/Argus-Adversial",
     demoUrl: null,
     status: "prototype",
+    teamProject: true,
   },
   {
     name: "Acc-Det",

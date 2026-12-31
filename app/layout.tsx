@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#090817",
+  themeColor: "#080808",
 };
 
 export const metadata: Metadata = {
@@ -35,6 +35,15 @@ export const metadata: Metadata = {
     "Chennai Institute of Technology",
   ],
   authors: [{ name: "ISHACK S" }],
+  icons: {
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon", sizes: "16x16 32x32" },
+      { url: "/isk-icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+    ],
+  },
   openGraph: {
     title: "ISHACK S — Software Engineer & AI Explorer",
     description:

@@ -9,12 +9,14 @@ type ArchiveProject = {
   demoUrl: string | null;
   status: string;
   isCTF?: boolean;
+  teamProject?: boolean;
 };
 
 const STATUS_LABELS: Record<string, string> = {
   concept: "Concept",
   prototype: "Prototype",
   published: "Published",
+  application: "Application",
 };
 
 export default function ProjectArchive() {
@@ -53,7 +55,7 @@ export default function ProjectArchive() {
             className="archive-project-grid"
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 300px), 1fr))",
+              gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
               gap: "1px",
               background: "#D83228",
               border: "1px solid var(--border-color)",
@@ -136,7 +138,8 @@ function ArchiveCard({
           display: "flex",
           justifyContent: "space-between",
           alignItems: "flex-start",
-          gap: "0.5rem",
+          flexWrap: "wrap",
+          gap: "0.75rem",
         }}
       >
         {project.isCTF ? (
@@ -174,21 +177,25 @@ function ArchiveCard({
           </div>
         )}
 
-        {/* Status badge */}
-        <span
-          className="archive-status"
+        {/* Status badges */}
+        <div
+          className="archive-status-group"
           style={{
-            fontFamily: "var(--font-mono)",
-            fontSize: "0.58rem",
-            fontWeight: 500,
-            letterSpacing: "0.08em",
-            textTransform: "uppercase",
-            padding: "0.15rem 0.5rem",
-            flexShrink: 0,
+            display: "flex",
+            flexWrap: "wrap",
+            justifyContent: "flex-end",
+            gap: "0.35rem",
+            maxWidth: "100%",
+            marginLeft: "auto",
           }}
         >
-          {STATUS_LABELS[project.status] ?? project.status}
-        </span>
+          {project.teamProject && (
+            <span className="archive-team-badge">Team Project</span>
+          )}
+          <span className="archive-status">
+            {STATUS_LABELS[project.status] ?? project.status}
+          </span>
+        </div>
       </div>
 
       {/* Description */}

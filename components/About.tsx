@@ -84,7 +84,7 @@ export default function About() {
                       marginBottom: "0.25rem",
                     }}
                   >
-                    CGPA
+                    CGPA • VERIFY
                   </span>
                   <span
                     style={{

@@ -128,11 +128,11 @@ The design system is defined in [`app/globals.css`](./app/globals.css):
 
 | Token | Value |
 |---|---|
-| `--bg-main` | `#07090B` |
-| `--accent-green` | `#A3FF65` |
-| `--accent-violet` | `#9D8BFF` |
-| `--text-primary` | `#F3F5F2` |
-| `--text-secondary` | `#98A39D` |
-| `--border-color` | `#29342D` |
+| `--bg-main` | `#080808` |
+| `--accent-green` | `#FF303F` |
+| `--accent-violet` | `#990018` |
+| `--text-primary` | `#F5F5F5` |
+| `--text-secondary` | `#A0A0A0` |
+| `--border-color` | `#292929` |
 | `--font-sans` | Space Grotesk |
 | `--font-mono` | JetBrains Mono |
