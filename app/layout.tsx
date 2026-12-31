@@ -36,10 +36,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "ISHACK S" }],
   icons: {
-    icon: [
-      { url: "/favicon.ico", type: "image/x-icon", sizes: "16x16 32x32" },
-      { url: "/isk-icon.svg", type: "image/svg+xml" },
-    ],
+    icon: [{ url: "/isk-favicon.ico", type: "image/x-icon", sizes: "16x16 32x32" }],
     apple: [
       { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
     ],
